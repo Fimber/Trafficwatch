@@ -1,0 +1,21 @@
+# TrafficWatch – Python dependencies
+# Install: pip install -r requirements.txt
+
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Computer vision
+ultralytics==8.3.27        # YOLOv8
+opencv-python==4.10.0.84   # video stream handling
+numpy==1.26.4
+
+# OCR (license plates)
+easyocr==1.7.2
+
+# Anthropic SDK (NL search only – not called per frame)
+anthropic==0.40.0
+
+# Utilities
+python-multipart==0.0.17   # FastAPI file upload support
+python-dotenv==1.2.2
